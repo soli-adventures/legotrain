@@ -416,6 +416,9 @@ void getOutBoundDestination() {
   } else if (engine.routeNum == 6) {
     strlcpy(engine.routeName,"Winter",11);
     strlcpy(engine.routeName,"Wonderland",11);
+  } else if (strcmp(engine.routeType,"Short Turn") == 0) {
+    strlcpy(engine.routeType,"Local To",11);
+    strlcpy(engine.routeName,"Sunrise",11);
   }
 
   if (strcmp(engine.routeType,"") == 0) {

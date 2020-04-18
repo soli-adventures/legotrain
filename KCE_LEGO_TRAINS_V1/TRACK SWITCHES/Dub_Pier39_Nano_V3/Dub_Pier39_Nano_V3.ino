@@ -242,11 +242,14 @@ void getDestination() {
     strlcpy(engine.routeName,"Market",11);
   } else if (strcmp(engine.routeType,"Depot via") == 0) {
     strlcpy(engine.routeType,"Depot via",11);
-  } else if (engine.routeNum == 1) {
-    strlcpy(engine.routeName,"Market",11);
+  } else if (engine.routeNum == 1 && strcmp(engine.routeType,"Short Turn") == 0) {
+    strlcpy(engine.routeType,"Short Turn",11);
+    strlcpy(engine.routeName,"Pier 39",11);
   } else if (engine.routeNum == 2 && strcmp(engine.routeType,"Short Turn") == 0) {
     strlcpy(engine.routeType,"Short Turn",11);
     strlcpy(engine.routeName,"Pier 39",11);
+  } else if (engine.routeNum == 1) {
+    strlcpy(engine.routeName,"Market",11);
   } else if (engine.routeNum == 2) {
     strlcpy(engine.routeType,"Express",11);
     strlcpy(engine.routeName,"Market",11);
