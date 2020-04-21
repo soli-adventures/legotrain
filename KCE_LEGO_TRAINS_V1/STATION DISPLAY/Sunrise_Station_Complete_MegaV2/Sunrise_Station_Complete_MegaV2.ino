@@ -285,10 +285,10 @@ void loop() {
     } else {
       low1++;
       at_platform1 = false;
+      platformStatus[0] = 1;
       if (low1 > STATE_WAIT_MAX) {
         if (display_platform == false) {
           platform1.locoID = 0;
-          platformStatus[0] = 1;
         }
       }
     }
@@ -296,15 +296,15 @@ void loop() {
     if (digitalRead(detect_platform2) == LOW) {
       //Serial.println("On Track 2");
       at_platform2 = true;
-      platformStatus[1] = 1;
+      platformStatus[1] = 0;
       low2 = 0;
     } else {
       low2++;
       at_platform2 = false;
+      platformStatus[1] = 1;
       if (low2 > STATE_WAIT_MAX) {
         if (display_platform == false) {
           platform2.locoID = 0;
-          platformStatus[1] = 0;
         }
       }
     }
@@ -312,15 +312,15 @@ void loop() {
     if (digitalRead(detect_platform3) == LOW) {
       //Serial.println("On Track 3");
       at_platform3 = true;
-      platformStatus[2] = 1;
+      platformStatus[2] = 0;
       low3 = 0;
     } else {
       low3++;
       at_platform3 = false;
+      platformStatus[2] = 1;
       if (low3 > STATE_WAIT_MAX) {
         if (display_platform == false) {
           platform3.locoID = 0;
-          platformStatus[2] = 0;
         }
       }
     }
