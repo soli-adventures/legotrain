@@ -470,7 +470,9 @@ void detectTrains(byte routeID) {
 }
 
 void detectTrains2(byte routeID) {
-  if (routeID == 1 || routeID == 5) {
+  if (strcmp(engine.routeType,"Express")==0)  {
+    SW302Points=switchTrack302(SW302,STRAIGHT_302);
+  } else if (routeID == 1 || routeID == 5) {
     SW302Points=switchTrack302(SW302,TURN_302);
   } else if (routeID == 0 && engine.locoID == 5) {
     SW302Points=switchTrack302(SW302,STRAIGHT_302);
