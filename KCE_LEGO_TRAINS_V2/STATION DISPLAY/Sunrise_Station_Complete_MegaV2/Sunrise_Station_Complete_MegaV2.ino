@@ -127,11 +127,11 @@ boolean clear_display = true;
 boolean display_platform = false;
 
 boolean platformStatus[] = {1,1,1,1,1};
-byte rn1PlatformPref[] = {2,1,3,4,5};
+byte rn1PlatformPref[] = {3,2,3,4,5};
 byte rn2PlatformPref[] = {2,3,1,4,5};
 byte rn3PlatformPref[] = {1,2,3,4,5};
 byte rn4PlatformPref[] = {3,2,1,4,5};
-byte rn5PlatformPref[] = {1,3,2,4,5};
+byte rn5PlatformPref[] = {2,1,2,4,5};
 byte rn6PlatformPref[] = {3,1,2,4,5};
 
 // Destination Sign Options
@@ -859,6 +859,9 @@ void getDestination() {
       strlcpy(engine.routeType,"Express",11);
       strlcpy(engine.routeName,"Market",11);
     }
+  } else if (engine.routeNum == 3 && strcmp(engine.routeType,"Express") == 0) {
+    strlcpy(engine.routeType,"Express",11);
+    strlcpy(engine.routeName,"KC Zoo",11);
   } else if (engine.routeNum == 3) {
     strlcpy(engine.routeName,"KC Zoo",11);
   } else if (engine.routeNum == 4) {

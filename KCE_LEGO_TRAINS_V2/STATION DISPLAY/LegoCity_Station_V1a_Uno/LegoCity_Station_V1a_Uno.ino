@@ -365,7 +365,7 @@ struct SIGN_t getPayload() {
 void detectTrains(byte routeID) {
   // Cargo/Passenger Switch
  
-  if (routeID == 1 || routeID == 3 || routeID == 4) {
+  if ((routeID == 1 || routeID == 3 || routeID == 4) &&  (strcmp(engine.routeType,"Express") != 0)) {
       SW401Points=switchTrack(SW401,TURN);
   } else {
       SW401Points=switchTrack(SW401,STRAIGHT);

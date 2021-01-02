@@ -428,6 +428,9 @@ void getOutBoundDestination() {
       strlcpy(engine.routeType,"Express",11);
       strlcpy(engine.routeName,"Sunrise",11);
     } else if (engine.routeNum == 5) {
+      if (strcmp(engine.routeType,"Express") == 0) {
+        strlcpy(engine.routeType,"Express",11);
+      }
       strlcpy(engine.routeName,"KC Zoo",11);
     }
   }
@@ -607,11 +610,11 @@ void detectInBoundTrains(byte routeID) {
   }
 
   // Passenger Platform Switch
-  if (routeID == 1 || routeID == 5) {
+  if (strcmp(engine.routeType,"Express")==0) {
+    SW501Points=switchTrack501(SW501,TURN1);
+  } else if (routeID == 1 || routeID == 5) {
     SW501Points=switchTrack501(SW501,STRAIGHT1);
     //Serial.println("Route 1 - Straight");
-  } else if (routeID == 2 && strcmp(engine.routeType,"Express")==0) {
-    SW501Points=switchTrack501(SW501,TURN1);
   } else if (strcmp(engine.routeName,"Pier39")==0 || strcmp(engine.routeName,"Market")==0 || strcmp(engine.routeType,"Short Turn")==0) {
     SW501Points=switchTrack501(SW501,STRAIGHT1);
     //Serial.println("Route 1 - Straight");

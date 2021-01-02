@@ -337,6 +337,9 @@ void getDestination() {
     strlcpy(engine.routeType,"Dwtn Loop",11);
     strlcpy(engine.routeName,"Lego City",11);
   } else if (engine.routeNum == 5) {
+    if (strcmp(engine.routeType,"Express") == 0) {
+      strlcpy(engine.routeType,"Express",11);
+    }
     strlcpy(engine.routeName,"KC Zoo",11);
   } else if (engine.routeNum == 6) {
     strlcpy(engine.routeType,"Winter",11);

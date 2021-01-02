@@ -296,11 +296,17 @@ void getDestination() {
     strlcpy(engine.routeType,"To:",11);
     strlcpy(engine.routeName,"Sunrise",11);
   } else if (engine.routeNum == 3) {
+    if (strcmp(engine.routeType,"Express") == 0) {
+      strlcpy(engine.routeType,"Express",11);
+    }
     strlcpy(engine.routeName,"Sunrise",11);
   } else if (engine.routeNum == 4) {
     strlcpy(engine.routeType,"Dwtn Loop",11);
     strlcpy(engine.routeName,"Airport",11);
   } else if (engine.routeNum == 5) {
+    if (strcmp(engine.routeType,"Express") == 0) {
+      strlcpy(engine.routeType,"Express",11);
+    }
     if (strcmp(engine.routeType,"To:") == 0) {
       strlcpy(engine.routeType,"Only to...",11);
       strlcpy(engine.routeName,"RT Airport",11);
