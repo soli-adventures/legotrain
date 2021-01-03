@@ -301,7 +301,7 @@ void detectTrains() {
     SW52Points=switchTrack(SW52,STRAIGHT);
   } else if (strcmp(engine.routeName,"Pier 39") == 0) {
     SW52Points=switchTrack(SW52,TURN);
-  } else if (strcmp(engine.routeName,"Airport") == 0) {
+  } else if (strcmp(engine.routeName,"RT Airport") == 0) {
     SW52Points=switchTrack(SW52,STRAIGHT);
   } else if (strcmp(engine.routeName,"Market") == 0) {
     SW52Points=switchTrack(SW52,TURN);

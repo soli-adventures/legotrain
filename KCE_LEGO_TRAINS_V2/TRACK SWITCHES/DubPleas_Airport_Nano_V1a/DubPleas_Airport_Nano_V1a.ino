@@ -208,7 +208,7 @@ void getDestination() {
     strlcpy(engine.routeName,"Sunrise",11);
   } else if (engine.routeNum == 4){
     strlcpy(engine.routeType,"Dwtn Loop",11);
-    strlcpy(engine.routeName,"Airport",11);
+    strlcpy(engine.routeName,"RT Airport",11);
   } else if (engine.routeNum == 5) {
     if (strcmp(engine.routeType,"Only to...") == 0) {
       strlcpy(engine.routeName,"Dub/Pleasn",11);
@@ -238,7 +238,7 @@ void detectTrains() {
     SW54Points=switchTrack(SW54,STRAIGHT);
   } else if (strcmp(engine.routeName,"Pier 39") == 0) {
     SW54Points=switchTrack(SW54,TURN);
-  } else if (strcmp(engine.routeName,"Airport") == 0) {
+  } else if (strcmp(engine.routeName,"RT Airport") == 0) {
     SW54Points=switchTrack(SW54,STRAIGHT);
   } else if (strcmp(engine.routeName,"Market") == 0) {
     SW54Points=switchTrack(SW54,TURN);
